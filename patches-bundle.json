@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-04T10:05:28",
-  "description": "## [1.4.0-dev.1](https://github.com/rustybrozen/anhpan-patches/compare/v1.3.6...v1.4.0-dev.1) (2026-12-04)\n\n### ✨ New Features\n\n* **zalo:** add notification sound reset fix patch ([b81bf7f](https://github.com/rustybrozen/anhpan-patches/commit/b81bf7f8f5e504bf3d5d5f1482288d48780ae347))",
-  "download_url": "https://github.com/rustybrozen/anhpan-patches/releases/download/v1.4.0-dev.1/patches-1.4.0-dev.1.mpp",
+  "created_at": "2026-12-04T10:10:10",
+  "description": "## [1.4.0-dev.2](https://github.com/rustybrozen/anhpan-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-12-04)\n\n### 🐛 Bug Fixes\n\n* **zalo:** widen notification sound branch search ([6450d7c](https://github.com/rustybrozen/anhpan-patches/commit/6450d7c8b0dbc5772da7cdb130179d64af7973a6))",
+  "download_url": "https://github.com/rustybrozen/anhpan-patches/releases/download/v1.4.0-dev.2/patches-1.4.0-dev.2.mpp",
   "signature_download_url": "",
-  "version": "1.4.0-dev.1"
+  "version": "1.4.0-dev.2"
 }

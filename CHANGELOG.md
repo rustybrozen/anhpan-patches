@@ -1,3 +1,9 @@
+## [1.4.0-dev.2](https://github.com/rustybrozen/anhpan-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* **zalo:** widen notification sound branch search ([6450d7c](https://github.com/rustybrozen/anhpan-patches/commit/6450d7c8b0dbc5772da7cdb130179d64af7973a6))
+
 ## [1.4.0-dev.1](https://github.com/rustybrozen/anhpan-patches/compare/v1.3.6...v1.4.0-dev.1) (2026-12-04)
 
 ### ✨ New Features
