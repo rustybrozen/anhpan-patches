@@ -1,3 +1,14 @@
+## [1.4.0](https://github.com/rustybrozen/anhpan-patches/compare/v1.3.6...v1.4.0) (2026-12-04)
+
+### ✨ New Features
+
+* **zalo:** add notification sound reset fix patch ([b81bf7f](https://github.com/rustybrozen/anhpan-patches/commit/b81bf7f8f5e504bf3d5d5f1482288d48780ae347))
+
+### 🐛 Bug Fixes
+
+* **zalo:** expect single sound branch in Lmbu;->a() ([1e3afcb](https://github.com/rustybrozen/anhpan-patches/commit/1e3afcbfa9c25f4fbd424e79c57252e9feeb68fe))
+* **zalo:** widen notification sound branch search ([6450d7c](https://github.com/rustybrozen/anhpan-patches/commit/6450d7c8b0dbc5772da7cdb130179d64af7973a6))
+
 ## [1.4.0-dev.3](https://github.com/rustybrozen/anhpan-patches/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2026-12-04)
 
 ### 🐛 Bug Fixes
