@@ -35,19 +35,19 @@ val anhpanNotificationSoundFixPatch = bytecodePatch(
         val instructions = method.implementation!!.instructions
 
         val branchIndices = buildList {
-            for (i in 0 until instructions.lastIndex) {
-                val read = instructions[i]
-                if (read.opcode != Opcode.IGET_BOOLEAN) continue
-                if ((read as? ReferenceInstruction)?.reference?.toString() != EXPECTED_SOUND_FIELD) continue
+            for (invokeIndex in instructions.indices) {
+                val invoke = instructions[invokeIndex]
+                if (invoke.opcode != Opcode.INVOKE_STATIC) continue
+                if ((invoke as? ReferenceInstruction)?.reference?.toString() != CLEAR_SOUND_HELPER) continue
 
-                val branch = instructions[i + 1]
-                if (branch.opcode != Opcode.IF_EQZ) continue
-
-                val hasClearSoundCall = (i + 2..minOf(i + 5, instructions.lastIndex)).any { j ->
-                    instructions[j].opcode == Opcode.INVOKE_STATIC &&
-                        (instructions[j] as? ReferenceInstruction)?.reference?.toString() == CLEAR_SOUND_HELPER
+                val searchStart = maxOf(0, invokeIndex - 15)
+                val branchIndex = (invokeIndex - 1 downTo searchStart).firstOrNull { j ->
+                    j > 0 &&
+                        instructions[j].opcode == Opcode.IF_EQZ &&
+                        instructions[j - 1].opcode == Opcode.IGET_BOOLEAN &&
+                        (instructions[j - 1] as? ReferenceInstruction)?.reference?.toString() == EXPECTED_SOUND_FIELD
                 }
-                if (hasClearSoundCall) add(i + 1)
+                if (branchIndex != null) add(branchIndex)
             }
         }
 
