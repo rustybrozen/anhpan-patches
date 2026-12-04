@@ -1,3 +1,9 @@
+## [1.4.0-dev.3](https://github.com/rustybrozen/anhpan-patches/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* **zalo:** expect single sound branch in Lmbu;->a() ([1e3afcb](https://github.com/rustybrozen/anhpan-patches/commit/1e3afcbfa9c25f4fbd424e79c57252e9feeb68fe))
+
 ## [1.4.0-dev.2](https://github.com/rustybrozen/anhpan-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-12-04)
 
 ### 🐛 Bug Fixes
