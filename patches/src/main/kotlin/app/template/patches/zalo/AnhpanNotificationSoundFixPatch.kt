@@ -51,8 +51,8 @@ val anhpanNotificationSoundFixPatch = bytecodePatch(
             }
         }
 
-        check(branchIndices.size == 2) {
-            "Expected 2 inverted notification sound branches in Lmbu;->a(), found ${branchIndices.size}"
+        check(branchIndices.size == 1) {
+            "Expected 1 inverted notification sound branch in Lmbu;->a(), found ${branchIndices.size}"
         }
 
         for (branchIndex in branchIndices) {
