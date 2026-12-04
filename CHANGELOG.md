@@ -1,3 +1,9 @@
+## [1.4.0-dev.1](https://github.com/rustybrozen/anhpan-patches/compare/v1.3.6...v1.4.0-dev.1) (2026-12-04)
+
+### ✨ New Features
+
+* **zalo:** add notification sound reset fix patch ([b81bf7f](https://github.com/rustybrozen/anhpan-patches/commit/b81bf7f8f5e504bf3d5d5f1482288d48780ae347))
+
 ## [1.3.6](https://github.com/rustybrozen/anhpan-patches/compare/v1.3.5...v1.3.6) (2026-11-28)
 
 ### 🐛 Bug Fixes
