@@ -1,3 +1,13 @@
+## [1.5.0](https://github.com/rustybrozen/anhpan-patches/compare/v1.4.0...v1.5.0) (2026-12-08)
+
+### New Features
+
+* **zalo:** add custom call ringtone patch and update notification sound description ([65b9259](https://github.com/rustybrozen/anhpan-patches/commit/65b9259))
+
+### Bug Fixes
+
+* **zalo:** stop background ads tracking and usage logging ([eff3e25](https://github.com/rustybrozen/anhpan-patches/commit/eff3e25d08572dfec75268488e8ce59165e72dae))
+
 ## [1.4.1-dev.1](https://github.com/rustybrozen/anhpan-patches/compare/v1.4.0...v1.4.1-dev.1) (2026-12-07)
 
 ### 🐛 Bug Fixes
