@@ -1,3 +1,9 @@
+## [1.5.0-dev.1](https://github.com/rustybrozen/anhpan-patches/compare/v1.4.1-dev.1...v1.5.0-dev.1) (2026-12-07)
+
+### ✨ New Features
+
+* add custom call ringtone patch and update notification sound description ([65b9259](https://github.com/rustybrozen/anhpan-patches/commit/65b92598035a211dd2bf3e7557173e29862ab1c9))
+
 ## [1.4.1-dev.1](https://github.com/rustybrozen/anhpan-patches/compare/v1.4.0...v1.4.1-dev.1) (2026-12-07)
 
 ### 🐛 Bug Fixes
