@@ -1,3 +1,9 @@
+## [1.6.0](https://github.com/rustybrozen/anhpan-patches/compare/v1.5.1...v1.6.0) (2026-12-09)
+
+### ✨ New Features
+
+* **zalo:** add Zaloz custom icon and app name patch ([16ca08f](https://github.com/rustybrozen/anhpan-patches/commit/16ca08fabec986867c29d1aa7241174051d52379))
+
 ## [1.5.1](https://github.com/rustybrozen/anhpan-patches/compare/v1.5.0...v1.5.1) (2026-12-09)
 
 ### 🐛 Bug Fixes
