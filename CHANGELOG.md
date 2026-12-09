@@ -1,3 +1,9 @@
+## [1.5.1](https://github.com/rustybrozen/anhpan-patches/compare/v1.5.0...v1.5.1) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **zalo:** fix newsfeed VerifyError in ad block patch ([10c1c54](https://github.com/rustybrozen/anhpan-patches/commit/10c1c5430ece18d1eabf3452cf4ebc2b727d1406))
+
 ## [1.5.0](https://github.com/rustybrozen/anhpan-patches/compare/v1.4.0...v1.5.0) (2026-12-07)
 
 ### ✨ New Features
